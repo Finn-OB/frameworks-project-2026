@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-orange: #FE6201;
+  --color-orange-light: #FFB07E;
+  --color-paper: #F0F0F0;
+  --color-ink: #1F1F1F;
+  --font-sans: "Instrument Sans", sans-serif;
+}
