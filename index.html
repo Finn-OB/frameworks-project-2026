@@ -1,71 +1,351 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NeuroNav</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroNav | Home</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap"
-    rel="stylesheet"
-  />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./dist/output.css">
-
+    <link rel="stylesheet" href="./dist/output.css">
 </head>
 
-<body class="bg-white font-sans font-medium text-black leading-[1.2]">
+<body>
 
-  <!-- ============ NAVBAR ============ -->
-  <header class="px-6 pt-[46px]">
-    <nav class="mx-auto flex h-[57px] max-w-[792px] items-center font-bold">
+  <div>
+  <a href="how-it-works.html" >How it works</a>
+  <a href="process.html" >Process</a>
+  </div>
 
-      <div class="flex flex-1 items-center">
-        <a href="/" class="text-[40px] leading-none text-[#ffac78]">NeuroNav</a>
-      </div>
+    <!-- ============ HEADER / NAVBAR ============ -->
+    <header class="px-4 pt-[46px]">
+        <div class="mx-auto flex max-w-[792px] flex-col items-center gap-5 md:flex-row md:gap-0">
 
-      <ul class="flex h-[57px] w-[389px] shrink-0 items-center justify-center gap-1 rounded-[25px] border-2 border-black bg-white">
-        <li>
-          <a href="#" class="flex h-[33px] w-[87px] items-center justify-center rounded-[18px] pb-[5px] pt-[4px] text-[20px] transition-colors hover:bg-orange-on-light">Home</a>
-        </li>
-        <li>
-          <a href="#" class="flex h-[33px] w-[87px] items-center justify-center rounded-[18px] pb-[5px] pt-[4px] text-[20px] transition-colors hover:bg-orange-on-light">Services</a>
-        </li>
-        <li>
-          <a href="#" class="flex h-[33px] w-[87px] items-center justify-center rounded-[18px] pb-[5px] pt-[4px] text-[20px] transition-colors hover:bg-orange-on-light">Classes</a>
-        </li>
-        <li>
-          <a href="#" class="flex h-[33px] w-[87px] items-center justify-center rounded-[18px] pb-[5px] pt-[4px] text-[20px] transition-colors hover:bg-orange-on-light">Rooms</a>
-        </li>
-      </ul>
+            <div class="md:flex md:flex-1">
+                <a href="index.html"
+                   class="text-h2 font-bold text-logo focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange">
+                    NeuroNav
+                </a>
+            </div>
 
-      <div class="flex flex-1 items-center justify-end">
-        <a href="#" class="flex h-[33px] w-[87px] items-center justify-center rounded-[18px] bg-orange pb-[5px] pt-[4px] text-[20px] text-white drop-shadow-[0_0_1px_rgba(180,69,0,0.66)] hover:brightness-110">Help</a>
-      </div>
+            <nav aria-label="Main navigation"
+                 class="flex min-h-[57px] shrink-0 flex-wrap items-center justify-center gap-1 rounded-nav border-2 border-black bg-paper px-3 py-2.5 font-bold">
+                <a href="index.html" aria-current="page" class="nav-link">Home</a>
+                <a href="how-it-works.html" class="nav-link">Services</a>
+                <a href="process.html" class="nav-link">Classes</a>
+                <a href="process.html" class="nav-link">Rooms</a>
+            </nav>
 
-    </nav>
-  </header>
+            <div class="md:flex md:flex-1 md:justify-end">
+                <a href="support.html" class="btn-help">Help</a>
+            </div>
 
-  <main>
-
-    <!-- ============ HERO ============ -->
-    <div class="wrap">
-    <section class="mt-20 grid items-center gap-10 md:grid-cols-[1fr_460px]">
-        <div class="flex flex-col items-start gap-4">
-        <h1 class="h-xl">Campus Help</h1>
-        <p class="p-xl">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam sit amet est orci. Ut interdum faucibus
-        </p>
-        <a href="#" class="btn-cta">Find Help</a>
         </div>
-        <img src="images/hero-ux.png" alt=""
-            class="mx-auto w-full max-w-[460px]" />
-    </section>
-    </div>
+    </header>
+
+    <main>
+
+        <!-- ============ HERO ============ -->
+        <section class="wrap mt-20 grid items-center gap-10 md:grid-cols-[1fr_460px]">
+            <div class="flex flex-col items-start gap-4">
+                <h1 class="h-xl">Campus Help</h1>
+                <p class="p-xl">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam sit amet est orci. Ut interdum faucibus
+                </p>
+                <a href="#" class="btn-cta">Find Help</a>
+            </div>
+
+            <img src="images/hero-ux.png"
+                 alt="Illustration of a student using the NeuroNav app"
+                 class="mx-auto w-full max-w-[460px]">
+        </section>
+
+        <!-- ============ SERVICE CARDS ============ -->
+        <section class="wrap-wide mt-[107px]">
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+
+                <article class="card">
+                    <header class="card-head">
+                        <span>Services</span>
+                        <img src="images/dots.svg" alt="" class="h-4 w-11">
+                    </header>
+                    <div class="px-[30px] pt-[47px]">
+                        <span class="tag">Classes</span>
+                        <h3 class="card-title">Find Classes</h3>
+                    </div>
+                    <p class="card-desc">Course schedules, accommodations, and registration help</p>
+                    <img src="images/service-classes.png" alt=""
+                         class="absolute -bottom-px -right-px size-[136px] object-cover">
+                </article>
+
+                <article class="card">
+                    <header class="card-head">
+                        <span>How We Help</span>
+                        <img src="images/dots.svg" alt="" class="h-4 w-11">
+                    </header>
+                    <div class="px-[30px] pt-[47px]">
+                        <span class="tag">Advice</span>
+                        <h3 class="card-title max-w-[239px] leading-[0.88]">Talk to Professionals</h3>
+                    </div>
+                    <p class="card-desc">Advisors, disability officers, and mentors</p>
+                    <img src="images/service-advice.png" alt=""
+                         class="absolute bottom-[21px] right-[10px] size-[82px] object-cover">
+                </article>
+
+                <article class="card">
+                    <header class="card-head">
+                        <span>Support Areas</span>
+                        <img src="images/dots.svg" alt="" class="h-4 w-11">
+                    </header>
+                    <div class="px-[30px] pt-[47px]">
+                        <span class="tag">Wellbeing</span>
+                        <h3 class="card-title">Get Support</h3>
+                    </div>
+                    <p class="card-desc">Counselling, peer groups, and advocacy</p>
+                    <img src="images/service-support.png" alt=""
+                         class="absolute -bottom-px -right-px size-[114px] object-cover">
+                </article>
+
+                <article class="card">
+                    <header class="card-head">
+                        <span>Explore</span>
+                        <img src="images/dots.svg" alt="" class="h-4 w-11">
+                    </header>
+                    <div class="px-[30px] pt-[47px]">
+                        <span class="tag">Campus</span>
+                        <h3 class="card-title">Campus Help</h3>
+                    </div>
+                    <p class="card-desc">Where to go and who to ask</p>
+                    <img src="images/service-campus.png" alt=""
+                         class="absolute -bottom-px right-[13px] size-[96px] object-cover">
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ============ FIND CLASSES ============ -->
+        <section class="wrap mt-[120px]">
+            <h2 class="h-xl">Find Classes</h2>
+
+            <div class="filters relative flex-nowrap">
+    <span class="wdth-100 mr-[15px] text-lead font-bold">Filters:</span>
+
+    <details class="w-[387px] shrink-0">
+        <summary class="dropdown w-full">
+            Creative Computing Student
+            <img src="images/chevron.png" alt="" class="size-9">
+        </summary>
+        <div class="mt-2 rounded-control border border-line bg-paper p-2">
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Creative Computing Student</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Film &amp; TV Student</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Design for Stage &amp; Screen</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">All students</button>
+        </div>
+    </details>
+
+    <details class="w-[281px] shrink-0">
+        <summary class="dropdown w-full">
+            Atrium Building
+            <img src="images/chevron.png" alt="" class="size-9">
+        </summary>
+        <div class="mt-2 rounded-control border border-line bg-paper p-2">
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Atrium Building</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Carriglea Building</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Media Cube</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">All buildings</button>
+        </div>
+    </details>
+
+    <button type="button" class="chip w-[183px]">
+        UX Design
+        <img src="images/check.png" alt="" class="h-7 w-[29px]">
+    </button>
+</div>
 
 
-    
+            <div class="mt-2 grid gap-5 md:grid-cols-2">
+                <img src="images/map.png" alt="Map of the campus" class="h-[209px] w-full object-cover">
+
+                <article class="relative h-[209px] rounded-tr-card border border-line bg-paper px-[33px] pt-4">
+                    <h3 class="wdth-75 text-h2 font-bold text-ink">UX Design</h3>
+                    <p class="wdth-75 mt-4 text-lead font-medium">
+                        <span class="font-bold text-muted">Stefan Paz Berrios,</span> Atrium Building
+                    </p>
+                    <p class="wdth-100 absolute bottom-[18px] left-[33px] flex gap-[6px] text-small text-muted">
+                        <span class="font-semibold">Run time:</span><span>14:00 - 16:00</span>
+                    </p>
+                    <a href="#" class="btn-view absolute bottom-[30px] right-[15px]">View</a>
+                </article>
+            </div>
+
+            <div class="mt-2 grid min-h-[225px] gap-x-8 gap-y-6 rounded-br-card border border-line bg-paper p-6 md:grid-cols-[501px_1fr] md:pl-[42px]">
+                <div>
+                    <span class="notice-badge"><span class="text-orange">!</span>Notice</span>
+                    <h3 class="wdth-75 mt-[3px] text-h2 font-bold text-ink">Today’s class starts an hour late</h3>
+                    <p class="wdth-75 mt-4 text-lead font-medium">
+                        I have a meeting that runs over our usual start time, so we’ll begin at 3pm. The work to have ready is linked in Teams — check it before class.
+                    </p>
+                </div>
+
+                <ol class="flex flex-col gap-[23px] md:pt-[15px]">
+                    <li class="flex items-center gap-5">
+                        <span class="step-num rounded-full border border-orange">1</span>
+                        <span class="step-text">Prepare all of your assessment files for tomorrow</span>
+                    </li>
+                    <li class="flex items-center gap-5">
+                        <span class="step-num rounded-full border border-orange">2</span>
+                        <span class="step-text">Prepare all of your assessment files for tomorrow</span>
+                    </li>
+                    <li class="flex items-center gap-5">
+                        <span class="step-num rounded-full border border-orange">3</span>
+                        <span class="step-text">Prepare all of your assessment files for tomorrow</span>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ TALK TO A PROFESSIONAL ============ -->
+        <section class="mt-[120px] bg-band">
+            <div class="wrap grid items-center gap-8 pb-[90px] pt-20 md:grid-cols-2 lg:grid-cols-[545px_1fr] lg:items-start lg:pt-[130px]">
+
+                <div class="flex flex-col items-start gap-4">
+                    <h2 class="h-xl">Talk To A Professional</h2>
+                    <p class="p-xl">
+                        Book a one-to-one with an advisor, disability officer, or counsellor who understands what you need.
+                    </p>
+                    <a href="#" class="btn-cta">GET IN TOUCH!</a>
+                </div>
+
+                <img src="images/talk.png"
+                     alt="Two people talking on a sofa"
+                     class="w-full max-w-[483px] justify-self-end lg:-ml-8 lg:mt-[139px] lg:justify-self-start">
+
+            </div>
+        </section>
+
+        <!-- ============ GET SUPPORT ============ -->
+        <section class="mx-auto mt-[120px] grid max-w-[1280px] px-4 md:grid-cols-2 md:px-0">
+            <img src="images/support.png" alt="Two students sitting together"
+                 class="w-full max-w-[726px] md:ml-[6px] md:w-[726px] md:max-w-none">
+
+            <div class="relative z-10 flex flex-col items-start gap-4 md:mt-[94px] md:pl-6">
+                <h2 class="h-xl">Get Support</h2>
+                <p class="p-xl max-w-[578px]">
+                    Join a peer support group, a study circle, or an advocacy session. Sometimes the best help comes from someone who’s been through it.
+                </p>
+                <a href="#" class="btn-cta">GET SUPPORT</a>
+            </div>
+        </section>
+
+        <!-- ============ LOCAL STUFF TO DO ============ -->
+        <section class="wrap mt-[155px] grid items-center gap-8 md:grid-cols-[3fr_2fr] xl:grid-cols-[1fr_449px]">
+
+            <div class="flex flex-col items-start gap-4">
+                <h2 class="h-xl">Local stuff to do!</h2>
+                <p class="p-xl max-w-[578px]">
+                    Find things to do near you. Clubs and Societies, upcoming events and much more!
+                </p>
+                <a href="#" class="btn-cta">THINGS TO DO!!!</a>
+            </div>
+
+            <!-- the tan back shape is part of the exported image -->
+            <img src="images/arch.png" alt=""
+                 class="aspect-[449/392] w-full max-w-[449px] justify-self-end object-contain xl:-mr-[120px]">
+
+        </section>
+
+        <!-- ============ CAMPUS HELP RESULTS ============ -->
+        <section class="wrap mt-[239px]">
+            <h2 class="h-xl">Campus Help</h2>
+
+            <div class="filters relative flex-nowrap">
+    <span class="wdth-100 mr-[21px] text-lead font-bold">Filters:</span>
+
+    <details class="w-[268px] shrink-0">
+
+        <summary class="dropdown w-full">
+            Service Type
+            <img src="images/chevron.png" alt="" class="size-9">
+        </summary>
+        <div class="mt-2 rounded-control border border-line bg-paper p-2">
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Disability Support</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Counselling</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Writing Centre</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Maths Support</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">All services</button>
+        </div>
+    </details>
+
+    <details class="w-[349px] shrink-0">
+
+        <summary class="dropdown w-full">
+            Format
+            <img src="images/chevron.png" alt="" class="size-9">
+        </summary>
+        <div class="mt-2 rounded-control border border-line bg-paper p-2">
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">In person</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Online / video</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Phone</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Drop-in</button>
+            <button type="button" class="wdth-100 block w-full rounded-[8px] px-3 py-2 text-left text-lead font-medium text-ink hover:bg-orange-wash">Group session</button>
+        </div>
+    </details>
+
+    <button type="button" class="chip w-[209px] shrink-0 whitespace-nowrap font-medium">
+        Writing Centre
+        <img src="images/check.png" alt="" class="h-7 w-[29px]">
+    </button>
+</div>
+
+
+            <!-- result row: card LEFT, map RIGHT -->
+            <div class="mt-2 grid gap-5 md:grid-cols-2">
+                <article class="relative h-[209px] rounded-tl-card border border-line bg-paper pl-[42px] pt-[17px]">
+                    <h3 class="wdth-75 text-h2 font-bold text-black">Disability Support Office</h3>
+                    <p class="wdth-75 mt-4 text-lead font-medium text-ink">Carriglea Building, C006E, 9am - 5pm</p>
+                    <a href="#" class="btn-view absolute bottom-[54px] left-[42px]">View</a>
+                </article>
+
+                <img src="images/map.png" alt="Map of the campus" class="h-[209px] w-full object-cover">
+            </div>
+
+            <!-- notice card: list LEFT, text RIGHT, badge top-right -->
+            <div class="relative mt-2 grid min-h-[225px] gap-x-6 gap-y-6 rounded-bl-card border border-line bg-paper p-6 md:grid-cols-[1fr_501px] md:px-[18px] md:py-0 md:pl-[33px]">
+
+                <ol class="flex flex-col gap-[23px] md:pt-[52px]">
+                    <li class="flex items-center gap-5">
+                        <span class="step-num rounded-full border border-orange">1</span>
+                        <span class="step-text">Prepare all of your assessment files for tomorrow</span>
+                    </li>
+                    <li class="flex items-center gap-5">
+                        <span class="step-num rounded-full border border-orange">2</span>
+                        <span class="step-text">Prepare all of your assessment files for tomorrow</span>
+                    </li>
+                    <li class="flex items-center gap-5">
+                        <span class="step-num rounded-full border border-orange">3</span>
+                        <span class="step-text">Prepare all of your assessment files for tomorrow</span>
+                    </li>
+                </ol>
+
+                <div class="md:pt-[62px]">
+                    <h3 class="wdth-75 text-h2 font-bold text-black">Drop - in hours extended this week</h3>
+                    <p class="wdth-75 mt-4 text-lead font-medium text-ink">
+                        The Disability Support Office is open for drop-ins until 7pm all week, no appointment needed. Walk in at Student Services on the ground floor, or email ahead if you’d rather book a time.
+                    </p>
+                </div>
+
+                <span class="notice-badge absolute right-[18px] top-4"><span class="text-orange">!</span>Notice</span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="mt-[200px] min-h-[600px] bg-ink px-4 py-10 text-lead text-white">
+        <p class="wrap font-bold">NeuroNav</p>
+    </footer>
+
 </body>
 </html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroNav | Support</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./dist/output.css">
+</head>
+
+<body>
+
+    <!-- ============ HEADER / NAVBAR ============ -->
+    <header class="px-4 pt-[46px]">
+        <div class="mx-auto flex max-w-[792px] flex-col items-center gap-5 md:flex-row md:gap-0">
+
+            <div class="md:flex md:flex-1">
+                <a href="index.html"
+                   class="text-h2 font-bold text-logo focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange">
+                    NeuroNav
+                </a>
+            </div>
+
+            <nav aria-label="Main navigation"
+                 class="flex min-h-[57px] shrink-0 flex-wrap items-center justify-center gap-1 rounded-nav border-2 border-black bg-paper px-3 py-2.5 font-bold">
+                <a href="index.html" aria-current="page" class="nav-link">Home</a>
+                <a href="how-it-works.html" class="nav-link">Services</a>
+                <a href="process.html" class="nav-link">Classes</a>
+                <a href="process.html" class="nav-link">Rooms</a>
+            </nav>
+
+            <div class="md:flex md:flex-1 md:justify-end">
+                <a href="support.html" aria-current="page" class="btn-help">Help</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ============ HERO ============ -->
+        <section class="wrap-wide mt-20 grid gap-10 md:mt-[126px] md:grid-cols-[1fr_481px] md:items-start">
+            <div class="flex flex-col items-start gap-6 md:pl-[86px]">
+                <h1 class="h-xl"><span class="font-normal">Do you need</span> Help?</h1>
+                <p class="p-xl max-w-[486px] text-black">
+                    Pick a topic and we’ll point you in the right direction
+                </p>
+            </div>
+
+            <img src="images/help-hero.png"
+                 alt="Illustration of a person using a computer in a booth"
+                 class="w-full max-w-[481px] md:mt-[59px]">
+        </section>
+
+        <!-- ============ TOPIC CARDS ============ -->
+        <section class="wrap-wide mt-[120px] md:mt-[170px]">
+            <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+
+                <article class="card h-[357px]">
+                    <header class="card-head pl-[10px] text-[18px]">
+                        <span>Confused By The Campus?</span>
+                        <img src="images/dots.svg" alt="" class="h-4 w-11">
+                    </header>
+                    <div class="absolute inset-x-0 top-[132px] flex h-[100px] items-center justify-center">
+                        <img src="images/icon-campus.png" alt="" class="size-[97px] object-contain">
+                    </div>
+                    <a href="#" class="btn-cta absolute inset-x-0 bottom-[31px] mx-auto h-[57px] w-[189px] whitespace-nowrap px-4 text-[22px]">Campus</a>
+                </article>
+
+                <article class="card h-[357px]">
+                    <header class="card-head pl-[10px] text-[18px]">
+                        <span>Need To Talk To Somebody?</span>
+                        <img src="images/dots.svg" alt="" class="h-4 w-11">
+                    </header>
+                    <div class="absolute inset-x-0 top-[132px] flex h-[100px] items-center justify-center">
+                        <img src="images/icon-mental.png" alt="" class="size-[83px] object-contain">
+                    </div>
+                    <a href="#" class="btn-cta absolute inset-x-0 bottom-[31px] mx-auto h-[57px] w-[189px] whitespace-nowrap px-4 text-[22px]">Mental Health</a>
+                </article>
+
+                <article class="card h-[357px]">
+                    <header class="card-head pl-[10px] text-[18px]">
+                        <span>Confused By The Campus?</span>
+                        <img src="images/dots.svg" alt="" class="h-4 w-11">
+                    </header>
+                    <div class="absolute inset-x-0 top-[132px] flex h-[100px] items-center justify-center">
+                        <img src="images/icon-social.png" alt="" class="h-[59px] w-[107px] object-contain">
+                    </div>
+                    <a href="#" class="btn-cta absolute inset-x-0 bottom-[31px] mx-auto h-[57px] w-[189px] whitespace-nowrap px-4 text-[22px]">Socialising</a>
+                </article>
+
+                <article class="card h-[357px]">
+                    <header class="card-head pl-[10px] text-[18px]">
+                        <span>Confused By The Campus?</span>
+                        <img src="images/dots.svg" alt="" class="h-4 w-11">
+                    </header>
+                    <div class="absolute inset-x-0 top-[132px] flex h-[100px] items-center justify-center">
+                        <img src="images/icon-classes.png" alt="" class="size-[100px] object-contain">
+                    </div>
+                    <a href="#" class="btn-cta absolute inset-x-0 bottom-[31px] mx-auto h-[57px] w-[189px] whitespace-nowrap px-4 text-[22px]">Finding Classes</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ============ COMMON QUESTIONS (accordion) ============ -->
+        <section class="wrap-wide mt-[120px] md:mt-[210px] md:pl-[86px]">
+            <h2 class="h-xl text-black">Common Questions</h2>
+
+            <div class="mt-[45px]">
+
+                <details class="group py-10">
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
+                        <span class="wdth-75 text-h2 font-[480] text-black">How do I tell my lecturer I have autism, do I have to?</span>
+                        <img src="images/chevron.png" alt="" class="-my-3 size-[62px] shrink-0 transition-transform group-open:rotate-180">
+                    </summary>
+                    <p class="wdth-75 mt-4 max-w-[462px] text-[25px] font-medium text-black">
+                        No, you don't have to tell anyone. Disclosure is your choice, and you can share as much or as little as you want, whenever you're ready.
+                        If you do want to, the easiest route is usually an email before the semester gets busy — something like "I'm autistic and it affects. Here's what helps me." You don't owe anyone a diagnosis or medical details.
+                        You can also disclose to the disability or accessibility service instead of your lecturer, and they'll pass on what's needed without you having to repeat it to every tutor.
+                    </p>
+                </details>
+
+                <details class="group py-10">
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
+                        <span class="wdth-75 text-h2 font-[480] text-black">Can I get accommodations, and how do I ask?</span>
+                        <img src="images/chevron.png" alt="" class="-my-3 size-[62px] shrink-0 transition-transform group-open:rotate-180">
+                    </summary>
+                    <p class="wdth-75 mt-4 max-w-[462px] text-[25px] font-medium text-black">
+                        Yes. Register with the Disability Support Service as early in the year as you can — it's a short form plus a conversation, and they may ask for documentation. Once you're registered they arrange things like extra time in exams, note-taking support, and adjustments for studio or group work.
+                        IADT is an art and design college, so it's worth asking specifically about studio-based assessments, crits and group projects — those are where adjustments matter most and where the standard exam accommodations don't always cover you.
+                        Accommodations aren't special treatment; they're adjustments so your course measures your ability rather than your barriers. If something isn't working mid-semester, go back to the service rather than struggling quietly.
+                    </p>
+                </details>
+
+                <details class="group py-10">
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
+                        <span class="wdth-75 text-h2 font-[480] text-black">Is there somewhere quiet I can go between classes?</span>
+                        <img src="images/chevron.png" alt="" class="-my-3 size-[62px] shrink-0 transition-transform group-open:rotate-180">
+                    </summary>
+                    <p class="wdth-75 mt-4 max-w-[462px] text-[25px] font-medium text-black">
+                        Yes. The library is the obvious one — it's in the main building and has silent study areas where talking isn't allowed.
+                        Beyond that, IADT's campus is compact, so good bets are empty studios and classrooms between timetabled hours, and the seating areas away from the main concourse, which gets loud at lunch. If you're registered with the Disability Support Service, ask them directly about low-stimulation or sensory-friendly spaces — some are bookable and not advertised.
+                        If you need somewhere predictable every week, ask the library or Student Services whether a room can be booked regularly for you.
+                    </p>
+                </details>
+
+                <details class="group py-10" open>
+                    <summary class="flex cursor-pointer list-none items-center justify-between gap-6 [&::-webkit-details-marker]:hidden">
+                        <span class="wdth-75 text-h2 font-[480] text-black">Who do I contact if I’m struggling?</span>
+                        <img src="images/chevron.png" alt="" class="-my-3 size-[62px] shrink-0 transition-transform group-open:rotate-180">
+                    </summary>
+                    <p class="wdth-75 mt-4 max-w-[462px] text-[25px] font-medium text-black">
+                        Start with your personal tutor or course leader — they know your programme and can point you to the right support.
+                        For anything affecting your studies, the Disability Support Service and the counselling service (both through Student Services) are free and confidential. The Students' Union can also help if you're not sure who to ask.
+                        If you're in crisis, contact IADT's emergency or on-call number, or in Ireland call Samaritans on 116 123 any time, or text 50808. The HSE's text service and Pieta House (1800 247 247) are also free.
+                    </p>
+                </details>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="mt-[200px] min-h-[600px] bg-ink px-4 py-10 text-lead text-white">
+        <p class="wrap font-bold">NeuroNav</p>
+    </footer>
+
+</body>
+</html>

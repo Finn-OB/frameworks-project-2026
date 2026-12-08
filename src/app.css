@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  /* ---- fonts ---- */
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-sans);
+
+  /* ---- colour ---- */
+  --color-paper: #ffffff;
+  --color-band: #f2f1ed;          /* "Talk To A Professional" band */
+  --color-ink: #1b1d3a;           /* headings + body copy (Figma "navy") */
+  --color-orange: #fe6201;        /* buttons, tag borders, "!" */
+  --color-orange-light: #ffb07e;
+  --color-orange-wash: #fddca8;   /* nav hover / active */
+  --color-logo: #ffac78;
+  --color-dark: #383838;          /* Notice badge, selected chip */
+  --color-line: #d9d9d9;          /* card + dropdown borders */
+  --color-muted: #515151;         /* small grey text */
+  --color-tag: #2f2828;           /* text inside tag pills */
+  --color-arch: #cac6be;          /* back arch shape */
+
+  /* ---- type scale (fluid; reaches 80px / 40px at 1280px wide) ---- */
+  --text-display: clamp(2.75rem, 1.5rem + 4.4vw, 5rem);
+  --text-display--line-height: 0.98;
+  --text-h2: clamp(1.625rem, 1.1rem + 1.8vw, 2.5rem);
+  --text-h2--line-height: 1.2;
+  --text-lead: 1.25rem;            /* 20px */
+  --text-lead--line-height: 1.2;
+  --text-small: 0.9375rem;         /* 15px */
+  --text-small--line-height: 1.5;
+
+  /* ---- radii ---- */
+  --radius-pill: 26px;             /* buttons + tags */
+  --radius-nav: 25px;              /* nav pill */
+  --radius-link: 18px;             /* nav links + Help button */
+  --radius-control: 11px;          /* dropdowns + chips */
+  --radius-card: 24px;             /* one corner of result/notice cards */
+  --radius-badge: 7px;
+
+  /* ---- hard "sticker" shadows ---- */
+  --shadow-pop: 2px 5px 0 #000;
+  --shadow-pop-sm: 0 3px 0 #000;
+  --shadow-help: 0 0 1px rgb(180 69 0 / 0.66);
+}
+
+:root {
+  --rule: 1px;
+}
+
+/* ---- variable-font width axis (Tailwind has no built-in utility for this) ---- */
+@utility wdth-75  { font-variation-settings: "wdth" 75; }
+@utility wdth-100 { font-variation-settings: "wdth" 100; }
+
+@layer base {
+  body {
+    @apply bg-paper font-sans font-medium text-black wdth-75;
+  }
+}
+
+@layer components {
+  /* ---------- layout ---------- */
+  .wrap      { @apply mx-auto w-full max-w-[1029px] px-4; }  /* 997px content */
+  .wrap-wide { @apply mx-auto w-full max-w-[1232px] px-4; }  /* 1200px content */
+
+  /* ---------- image placeholder (swap for a real <img> later) ---------- */
+  .ph { @apply grid place-items-center border-2 border-dashed border-muted/40 bg-black/5 p-2 text-center text-small font-semibold text-muted; }
+
+  /* ---------- navbar ---------- */
+  .nav-link {
+    @apply wdth-75 flex h-[33px] items-center justify-center rounded-link px-[22px] pb-[5px] pt-[4px] text-lead font-bold text-black
+           hover:bg-orange-wash aria-[current=page]:bg-orange-wash
+           focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange;
+  }
+  .btn-help {
+    @apply wdth-75 flex h-[33px] items-center justify-center rounded-link bg-orange px-[22px] pb-[5px] pt-[4px] text-lead font-bold text-white shadow-help
+           hover:brightness-110
+           focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange;
+  }
+
+  /* ---------- type ---------- */
+  .h-xl { @apply wdth-75 text-display font-bold text-ink; }
+  .p-xl { @apply wdth-75 text-h2 font-medium text-ink; }
+
+  /* ---------- buttons ---------- */
+  .btn-cta  { @apply wdth-100 inline-flex items-center justify-center rounded-pill bg-orange px-[41px] py-[11px] text-lead font-bold text-white shadow-pop transition-transform hover:translate-y-0.5; }
+  .btn-view { @apply wdth-100 inline-flex h-[34px] w-[87px] items-center justify-center rounded-pill bg-orange text-lead font-bold text-white shadow-pop-sm transition-transform hover:translate-y-px; }
+
+  /* ---------- service cards ---------- */
+  .card       { @apply relative h-[365px] overflow-hidden border border-line bg-paper; }
+  .card-head  { @apply wdth-75 flex h-[41px] items-center justify-between border-b border-line pl-[30px] pr-[13px] text-lead font-bold text-black; }
+  .tag        { @apply wdth-100 inline-flex h-[34px] items-center rounded-pill border border-orange bg-paper px-[25px] text-lead font-bold text-tag; }
+  .card-title { @apply wdth-75 mt-2 text-h2 font-bold text-ink; }
+  .card-desc  { @apply wdth-75 absolute bottom-10 left-[30px] w-[158px] text-lead font-medium; }
+
+  /* ---------- filters ---------- */
+  .filters > details { @apply relative shrink-0; }
+  .filters > details > summary { @apply list-none cursor-pointer; }
+  .filters > details > summary::-webkit-details-marker { display: none; }
+  .filters > details[open] > summary img { @apply rotate-180; }
+  .filters > details > div { @apply absolute left-0 top-[calc(100%+8px)] z-30 w-[max-content] min-w-full rounded-control border border-line bg-paper p-2 shadow-[0_8px_20px_rgba(27,29,58,0.12)]; }
+
+  .filters  { @apply mt-10 flex flex-wrap items-center gap-x-5 gap-y-3; }
+  .dropdown { @apply wdth-100 flex h-[42px] items-center justify-between rounded-control border border-line bg-paper px-1 py-[3px] text-left text-lead font-medium text-black; }
+  .chip     { @apply wdth-100 flex h-10 items-center justify-between rounded-control border border-line bg-dark pl-6 pr-[13px] text-lead font-semibold text-white; }
+
+  /* ---------- notice card ---------- */
+  .notice-badge { @apply wdth-100 inline-flex h-[47px] w-[129px] items-center gap-[9px] rounded-badge bg-dark pl-6 text-lead font-bold text-white; }
+  .step-num     { @apply relative grid size-8 shrink-0 place-items-center text-small font-semibold text-muted; }
+  .step-text    { @apply wdth-100 text-small font-semibold text-muted; }
+}
